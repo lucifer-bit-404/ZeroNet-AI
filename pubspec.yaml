@@ -1,0 +1,23 @@
+name: zeronet_ai
+description: ZeroNet AI - offline-first disaster and crisis mesh copilot (hackathon prototype).
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # No third-party packages needed for the prototype.
+  # Later, behind the existing interfaces:
+  #   sqflite                -> persistent offline queue
+  #   nearby_connections     -> real BLE / Wi-Fi Direct MeshService
+  #   (on-device LLM plugin) -> TriageService fallback hook
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
